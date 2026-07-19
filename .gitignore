@@ -1,0 +1,24 @@
+# .gitignore
+# ---------------------------------------------------------------------------
+# A .gitignore file tells git which files to NEVER save/track. This keeps your
+# repo clean and stops you from accidentally uploading junk or secrets.
+# Each line is a pattern; anything matching it is ignored.
+# ---------------------------------------------------------------------------
+
+# Python's auto-generated cache files (safe to ignore, always regenerated)
+__pycache__/
+*.py[cod]
+
+# Virtual environments — big, machine-specific folders you never want in git
+.venv/
+venv/
+env/
+
+# Editor and operating-system clutter
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secret files (API keys, passwords). NEVER commit real secrets to a repo.
+.env

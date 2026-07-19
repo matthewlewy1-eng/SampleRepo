@@ -1,0 +1,15 @@
+# requirements.txt
+# ---------------------------------------------------------------------------
+# This file lists the external Python packages your project depends on —
+# code other people wrote that you can reuse instead of building from scratch.
+#
+# This project currently uses only tools built into Python, so the list below
+# is empty. When you're ready for real data analysis, you'd add a line here,
+# for example:
+#
+#     pandas
+#
+# ...and then install everything listed in this file with one command:
+#
+#     pip install -r requirements.txt
+# ---------------------------------------------------------------------------
